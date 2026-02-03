@@ -20,12 +20,13 @@
 
     <body>
     <?php
-    /*
-    Step 1:  Write "Hello PHP"
-    */
+
+    // Step 1:  Write "Hello PHP"
+    echo "Hello PHP"
+    
     ?>
+
     </body>
-    <p>Hello PHP</p>
 
     </html>
   </article>

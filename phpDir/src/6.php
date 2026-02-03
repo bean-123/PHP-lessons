@@ -15,14 +15,20 @@
 
 
     <?php
+		// Step1: Make a form that submits one value to POST super global
+?>
+    <form method="post">
+      <input type="text" name="name" placeholder="Type your name here">
+      <input type="submit">
+    </form>
 
-		/*  Step1: Make a form that submits one value to POST super global
+    <?php
+    if(isset($_POST['name'])){
+      echo "<p>Hello, " . htmlspecialchars($_POST['name']) . "!</p>";
+    }
+    ?>
 
 
- */
-
-
-		?>
 
 
   </article>

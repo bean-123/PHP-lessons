@@ -26,6 +26,17 @@
 		Step 4 - echo the variable
 
 	*/
+
+	$textToEncrypt = "hello world";
+	$salt = "zT9u7G72Ksdlh8";
+	$encryptedText = crypt($textToEncrypt, $salt);
+	echo $encryptedText;
+
+	/* OR
+	$textToEncrypt = "hello world";
+	$hash = password_hash($textToEncrypt, PASSWORD_DEFAULT);
+	echo $hash;
+	*/
 	
 	?>
 
