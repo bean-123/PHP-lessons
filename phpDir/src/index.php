@@ -48,7 +48,7 @@ $pass = 'lionPass';
 
 
       <p>PS: If you have some suggestions or questions make them at the discussion page or contact me directly at <a
-          href="mailto:santosh.kalwar@bc.fi" target="_top">santosh.kalwar@bc.fi </a></p>
+          href="mailto:martin@bc.fi" target="_top">martin@bc.fi </a></p>
 
     </div>
 
